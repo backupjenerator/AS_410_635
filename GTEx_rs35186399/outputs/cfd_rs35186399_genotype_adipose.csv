@@ -1,0 +1,7 @@
+tissue,tissue_id,genotype,n,mean_normalized_expr,sem,gtex_nes,gtex_nominal_p
+Adipose - Subcutaneous,Adipose_Subcutaneous,G/G,569,-0.0011220336446491454,0.041461704361610695,-0.10423762540071209,0.40047913737713436
+Adipose - Subcutaneous,Adipose_Subcutaneous,G/A,12,0.053203095317114125,0.3305415853710905,-0.10423762540071209,0.40047913737713436
+Adipose - Subcutaneous,Adipose_Subcutaneous,A/A,0,nan,0.0,-0.10423762540071209,0.40047913737713436
+Adipose - Visceral (Omentum),Adipose_Visceral_Omentum,G/G,460,0.0026585150651756936,0.04647021086674172,-0.25632137143886347,0.11045996523675508
+Adipose - Visceral (Omentum),Adipose_Visceral_Omentum,G/A,9,-0.1358796588867564,0.17961377136202808,-0.25632137143886347,0.11045996523675508
+Adipose - Visceral (Omentum),Adipose_Visceral_Omentum,A/A,0,nan,0.0,-0.25632137143886347,0.11045996523675508

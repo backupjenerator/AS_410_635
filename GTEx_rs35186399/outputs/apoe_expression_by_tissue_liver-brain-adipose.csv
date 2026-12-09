@@ -1,0 +1,17 @@
+tissue,tissue_id,n_samples,median_tpm,q1_tpm,q3_tpm
+Liver,Liver,226,3181.5,2333.0,4091.0
+Brain - Substantia nigra,Brain_Substantia_nigra,139,1673.0,1082.0,2424.0
+Brain - Nucleus accumbens (basal ganglia),Brain_Nucleus_accumbens_basal_ganglia,246,1659.0,1278.75,1983.75
+Brain - Caudate (basal ganglia),Brain_Caudate_basal_ganglia,246,1593.5,1253.75,2083.25
+Brain - Putamen (basal ganglia),Brain_Putamen_basal_ganglia,205,1510.0,1120.0,1861.0
+Brain - Amygdala,Brain_Amygdala,152,1154.5,685.0749999999999,1584.25
+Brain - Hypothalamus,Brain_Hypothalamus,202,954.0999999999999,652.55,1422.75
+Brain - Anterior cingulate cortex (BA24),Brain_Anterior_cingulate_cortex_BA24,176,757.25,535.2,921.9
+Brain - Cerebellum,Brain_Cerebellum,241,748.9,535.0,976.1
+Brain - Cerebellar Hemisphere,Brain_Cerebellar_Hemisphere,215,629.5,404.1,836.25
+Brain - Frontal Cortex (BA9),Brain_Frontal_Cortex_BA9,209,624.1,416.3,768.5
+Brain - Hippocampus,Brain_Hippocampus,197,611.9,394.5,893.1
+Brain - Cortex,Brain_Cortex,255,604.2,466.9,723.85
+Brain - Spinal cord (cervical c-1),Brain_Spinal_cord_cervical_c-1,159,576.8,361.3,871.0
+Adipose - Subcutaneous,Adipose_Subcutaneous,663,430.4,282.7,635.35
+Adipose - Visceral (Omentum),Adipose_Visceral_Omentum,541,262.7,173.6,457.0

@@ -1,0 +1,55 @@
+tissue,tissue_id,n_samples,median_tpm,q1_tpm,q3_tpm
+Adipose - Subcutaneous,Adipose_Subcutaneous,663,2110.0,1465.5,2855.0
+Adipose - Visceral (Omentum),Adipose_Visceral_Omentum,541,1401.0,974.1,1941.0
+Bladder,Bladder,21,1301.0,877.0,1483.0
+Breast - Mammary Tissue,Breast_Mammary_Tissue,459,1296.0,783.3,1876.5
+Cervix - Ectocervix,Cervix_Ectocervix,9,1083.0,535.8,1164.0
+Vagina,Vagina,156,1073.5,603.1,1705.25
+Nerve - Tibial,Nerve_Tibial,619,1073.0,684.0999999999999,1523.0
+Artery - Coronary,Artery_Coronary,240,919.65,493.32500000000005,1366.5
+Esophagus - Gastroesophageal Junction,Esophagus_Gastroesophageal_Junction,375,602.6,387.0,1054.0
+Heart - Atrial Appendage,Heart_Atrial_Appendage,429,558.9,367.0,817.2
+Skin - Sun Exposed (Lower leg),Skin_Sun_Exposed_Lower_leg,701,548.1,341.5,856.2
+Skin - Not Sun Exposed (Suprapubic),Skin_Not_Sun_Exposed_Suprapubic,604,524.9,326.775,804.1
+Thyroid,Thyroid,653,522.8,350.9,779.4
+Lung,Lung,578,507.04999999999995,310.775,780.825
+Cervix - Endocervix,Cervix_Endocervix,10,456.95,345.65,644.775
+Fallopian Tube,Fallopian_Tube,9,424.9,328.9,682.3
+Esophagus - Muscularis,Esophagus_Muscularis,515,392.6,241.55,599.8
+Artery - Tibial,Artery_Tibial,663,370.9,225.8,569.0
+Colon - Transverse,Colon_Transverse,406,263.70000000000005,167.3,538.85
+Prostate,Prostate,245,259.2,137.6,540.3
+Colon - Sigmoid,Colon_Sigmoid,373,253.4,116.7,503.8
+Minor Salivary Gland,Minor_Salivary_Gland,162,238.5,154.15,397.375
+Small Intestine - Terminal Ileum,Small_Intestine_Terminal_Ileum,187,224.4,121.3,383.4
+Artery - Aorta,Artery_Aorta,432,193.2,102.0,376.625
+Stomach,Stomach,359,177.3,80.065,412.9
+Esophagus - Mucosa,Esophagus_Mucosa,555,160.3,94.185,298.75
+Heart - Left Ventricle,Heart_Left_Ventricle,432,160.15,89.0125,236.45
+Muscle - Skeletal,Muscle_Skeletal,803,105.5,70.88,155.6
+Whole Blood,Whole_Blood,755,82.63,44.445,169.0
+Testis,Testis,361,76.21,47.88,124.6
+Cells - Cultured fibroblasts,Cells_Cultured_fibroblasts,504,66.21000000000001,20.615000000000002,269.425
+Ovary,Ovary,180,63.81,29.8975,133.875
+Uterus,Uterus,142,45.065,21.424999999999997,86.0275
+Spleen,Spleen,241,31.34,20.81,48.51
+Adrenal Gland,Adrenal_Gland,258,26.314999999999998,16.669999999999998,42.85
+Pancreas,Pancreas,328,17.11,11.67,28.795
+Kidney - Medulla,Kidney_Medulla,4,15.35,13.02,22.645
+Pituitary,Pituitary,283,11.11,7.6434999999999995,15.405000000000001
+Kidney - Cortex,Kidney_Cortex,85,6.525,3.087,19.41
+Brain - Spinal cord (cervical c-1),Brain_Spinal_cord_cervical_c-1,159,6.212,3.852,9.6555
+Brain - Cerebellum,Brain_Cerebellum,241,5.792,4.236,7.207
+Brain - Cerebellar Hemisphere,Brain_Cerebellar_Hemisphere,215,5.015,3.9055,7.055999999999999
+Brain - Hypothalamus,Brain_Hypothalamus,202,4.8395,3.1822500000000002,6.66025
+Brain - Amygdala,Brain_Amygdala,152,4.026,2.5740000000000003,5.803
+Brain - Nucleus accumbens (basal ganglia),Brain_Nucleus_accumbens_basal_ganglia,246,4.016,2.6510000000000002,5.2105
+Brain - Cortex,Brain_Cortex,255,3.661,2.8455,4.7669999999999995
+Brain - Anterior cingulate cortex (BA24),Brain_Anterior_cingulate_cortex_BA24,176,3.6565,2.4655,4.68525
+Brain - Substantia nigra,Brain_Substantia_nigra,139,3.518,2.194,5.355
+Liver,Liver,226,3.4865000000000004,1.91725,6.5275
+Brain - Frontal Cortex (BA9),Brain_Frontal_Cortex_BA9,209,3.362,2.599,4.411
+Brain - Caudate (basal ganglia),Brain_Caudate_basal_ganglia,246,3.101,2.20575,4.14475
+Brain - Hippocampus,Brain_Hippocampus,197,3.036,2.144,4.195
+Brain - Putamen (basal ganglia),Brain_Putamen_basal_ganglia,205,2.67,1.758,3.721
+Cells - EBV-transformed lymphocytes,Cells_EBV-transformed_lymphocytes,174,2.4465000000000003,1.6357499999999998,3.3985
